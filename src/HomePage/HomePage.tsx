@@ -423,12 +423,11 @@ const renderAssetCards = (
           <h2 className="section__title">About</h2>
           <p className="section__text">
             Cheer Up! is a beachy indie-math rock band from Charlotte, North Carolina. 
-            The project is lead by two songwriting brothers, Andrew (vocals) and Reno (guitar/vocals), 
-            David (bass), Jay (drums), and Joaco (guitar). 
+            The project is lead by two songwriting brothers, Andrew (vocals) and Reno (guitar/vocals). The pair write, record, and engineer everything themselves. 
           </p>
             <></>
           <p className="section__text">
-            One of their latest singles, “Henry J. Fate,” has brought new attention to Cheer Up! surpassing 90k streams.
+            One of their latest singles, “Henry J. Fate,” has brought new attention to Cheer Up! surpassing 100k streams.
             
           </p>
           <div className="embed embed--spotify">
@@ -457,7 +456,7 @@ const renderAssetCards = (
               data-testid="embed-iframe"
               title="Cheer Up! Playlist on Spotify"
               style={{ borderRadius: 12 }}
-              src="https://open.spotify.com/embed/playlist/4plkLbAMlWwIFDe6xqDK2W?utm_source=generator"
+              src="https://open.spotify.com/embed/playlist/73hwJ8weSVIMzG1UlqWk1H?utm_source=generator"
               width="100%"
               height="352"
               frameBorder="0"
